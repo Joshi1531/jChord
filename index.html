@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>jChord</title>
+</head>
+<body>
+    <h1>jChord - Akkord bauen Quiz</h1>
+    <script type="text/javascript" src="script.js"></script>
+    <div id="left_cont">
+        <button onclick="gen_chord()">Nächster Akkord</button>
+        <p id="frage">Willkommen bei jChord!</p>
+        <p id="akt_tones">Drücke auf "nächster Akkord", um die Abfrage zu starten.</p>
+        <p id="expl">Erklärung: </p>
+        <button onclick="check()">Prüfen</button>
+        <button onclick="clear_inp()">Eingabe löschen</button>
+        <hr>
+        <div id="tone_btns"></div>
+        <br>
+        <hr>
+        <h2>Statistik</h2>
+        <p id="stat_1">Stats</p>
+        <br>
+        <hr>
+        <p class="spaced_txt">Achtung vor Verwechslungen:<br>Wie du sicher schonmal gehört hast, ist E# auf dem Papier nicht das selbe wie F. Ein Akkord muss theoretisch immer dem "Schneemann-Prinzip" folgen. Das bedeutet, 
+            jeder Ton ist eine Notenzeile über dem vorherigen, was wie ein Schneemann aussieht.<br><br>A#-Dur: A#, C#, F <-- Wäre falsch, da diese Töne keinen Schneemann in den Noten bilden.<br>
+            A#-Dur: A#, C#, E# <-- bidlet einen Schneemann<br><br>jChord ist so gebaut, dass Töne wie E# gar nicht existieren können.<br>Sei dir also bewusst:
+            Wenn bei Akkorden mit schwierigen Vorzeichen auf einmal ein C oder F auftaucht, ist das möglicherweise nicht korrekt.<br><br>An der Praxis ändert sich nichts. Und natürlich ist jedes B# auch ein C.</p>
+    </div>
+    <div id="right_cont">
+        <h2>Einstellungen</h2>
+        <h3>Enharmonischer Bias</h3>
+        <p>Entscheidet zwischen Bs und Kreuzen.</p>
+        <select id="harmon_bias" onchange="setts()">
+            <option value="0">Zufall</option>
+            <option value="1">Immer Bs</option>
+            <option value="2">Immer Kreuze</option>
+            <option value="3">Immer das einfachere (z.B. Bb statt A#)</option>
+            <option value="4">Immer das schewere (z.B. D# statt Eb)</option>
+        </select>
+        <br>
+        <h3>Eingabe-Buttons</h3>
+        <p>Welche Vorzeichen auf den Buttons angezeigt werden.</p>
+        <select id="btn_harm" onchange="setts()">
+            <option value="0">Bs</option>
+            <option value="1">Kreuze</option>
+        </select>
+    </div>
+</body>
+</html>

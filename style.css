@@ -1,0 +1,62 @@
+body {
+    background-color: #412e47;
+    color: aliceblue;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#left_cont {
+    float: left;
+    width: 48%;
+}
+
+#right_cont {
+    float: right;
+    width: 48%;
+    border-left: 2px solid #8dddaf;
+    padding: 1vh;
+}
+
+h1 {
+    width: 100%;
+    text-align: center;
+    border-bottom: 3px dotted;
+    padding-bottom: 1vh;
+}
+
+#tone_btns {
+    border: 2px solid beige;
+    border-radius: 10px;
+    display: flex;
+    padding: 1vh;
+    gap: 1.5rem;
+}
+#tone_btns button{
+    background-color: rgb(148, 103, 103);
+    border: none;
+    color: white;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 9px;
+    text-align: center;
+    padding: 0 !important;
+}
+
+button {
+    border-radius: 11px;
+    padding: 1rem;
+}
+
+select {
+    width: fit-content;
+    height: 2rem;
+    padding-left: 0.4rem;
+    padding-right: 0.4rem;
+}
+
+.spaced_txt {
+    line-height: 1.3rem !important;
+}
+
+#expl {
+    color: #fff89b;
+}
